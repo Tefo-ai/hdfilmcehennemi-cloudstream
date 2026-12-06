@@ -1,0 +1,22 @@
+[
+  {
+    "iconUrl": "https://www.google.com/s2/favicons?domain=https%3A%2F%2Fwww.hdfilmcehennemi.nl&sz=%size%",
+    "apiVersion": 1,
+    "repositoryUrl": "https://github.com/kullaniciadi/hdfilmcehennemi-cloudstream",
+    "fileSize": 0,
+    "status": 1,
+    "language": "tr",
+    "authors": [
+      "Topluluk"
+    ],
+    "tvTypes": [
+      "Movie",
+      "TvSeries"
+    ],
+    "version": 1,
+    "internalName": "HDFilmCehennemi",
+    "description": "https://www.hdfilmcehennemi.nl üzerinden Türkçe dublaj ve altyazılı film/dizi izleme eklentisi.",
+    "url": "https://raw.githubusercontent.com/kullaniciadi/hdfilmcehennemi-cloudstream/builds/HDFilmCehennemi.cs3",
+    "name": "HDFilmCehennemi"
+  }
+]
