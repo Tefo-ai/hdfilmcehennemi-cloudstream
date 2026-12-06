@@ -35,7 +35,7 @@ subprojects {
     apply(plugin = "com.lagradost.cloudstream3.gradle")
 
     cloudstream {
-        setRepo(System.getenv("GITHUB_REPOSITORY") ?: "kullaniciadi/hdfilmcehennemi-cloudstream")
+        setRepo(System.getenv("GITHUB_REPOSITORY") ?: "Tefo-ai/hdfilmcehennemi-cloudstream")
     }
 
     android {
